@@ -1,18 +1,27 @@
 # FortiCNAPP Azure Essential Eight Compliance Frameworks
 
-Two FortiCNAPP custom compliance frameworks that map the Australian Cyber Security Centre (ACSC) Essential Eight Maturity Model to Azure CSPM policies:
+Two FortiCNAPP custom compliance frameworks that map the Australian Cyber Security Centre (ACSC) **Essential Eight Maturity Model — Nov 2023 revision** to Azure CSPM policies:
 
-- **Azure Essential Eight ML1** — Maturity Level 1 baseline
-- **Azure Essential Eight ML2** — Maturity Level 2 (superset: contains all of ML1 plus ML2 additions)
+- **Azure Essential Eight Nov 2023 ML1** — Maturity Level 1 baseline
+- **Azure Essential Eight Nov 2023 ML2** — Maturity Level 2 (superset: contains all of ML1 plus ML2 additions)
 
 Each framework binds `lacework-global-*` Azure policies to the eight Essential Eight strategies. ML2 is the mandatory target for Australian noncorporate Commonwealth entities under the PGPA Act (PSPF Section 14.2), so it is the primary framework for most AU government engagements.
 
 Peer to the NZISM v3.7 mapping: <a href="https://github.com/andrewbearsley/forticnapp-azure-cspm-nzism" target="_blank">forticnapp-azure-cspm-nzism</a>.
 
+## Version
+
+Based on the ACSC Essential Eight Maturity Model as published on <a href="https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/essential-eight/essential-eight-maturity-model" target="_blank">cyber.gov.au</a>:
+
+- First published: 30 Jun 2017
+- Last updated: 27 Nov 2023
+
+The ACSC does not use a semantic version number. The "Nov 2023" tag in the framework name and filenames tracks the last-updated date of the source. If the ACSC publishes a revised Maturity Model, the intended flow is: bump the date suffix, delete the existing frameworks in the target tenant, re-POST.
+
 ## Files
 
-- `azure_essential_eight_ml1.json` — ML1 framework definition
-- `azure_essential_eight_ml2.json` — ML2 framework definition (superset)
+- `azure_essential_eight_nov2023_ml1.json` — ML1 framework definition
+- `azure_essential_eight_nov2023_ml2.json` — ML2 framework definition (superset)
 
 ## Coverage caveat, up front
 
@@ -61,7 +70,7 @@ curl -s -X POST \
   -H "Content-Type: application/json" \
   -H "Account-Name: $SUBACCOUNT" \
   "https://${ACCOUNT}.lacework.net/api/v2/Frameworks" \
-  -d @azure_essential_eight_ml1.json | jq '.data | {guid, name, domains, sectionCount: (.sections | length)}'
+  -d @azure_essential_eight_nov2023_ml1.json | jq '.data | {guid, name, domains, sectionCount: (.sections | length)}'
 
 # Create ML2 (superset)
 curl -s -X POST \
@@ -69,7 +78,7 @@ curl -s -X POST \
   -H "Content-Type: application/json" \
   -H "Account-Name: $SUBACCOUNT" \
   "https://${ACCOUNT}.lacework.net/api/v2/Frameworks" \
-  -d @azure_essential_eight_ml2.json | jq '.data | {guid, name, domains, sectionCount: (.sections | length)}'
+  -d @azure_essential_eight_nov2023_ml2.json | jq '.data | {guid, name, domains, sectionCount: (.sections | length)}'
 
 # List (filtered)
 curl -s -H "Authorization: Bearer $TOKEN" -H "Account-Name: $SUBACCOUNT" \
@@ -102,7 +111,7 @@ In the FortiCNAPP console: **Compliance > Framework Catalog > Managed by you**. 
 A subset of Lacework's Azure policy library ships disabled by default. Once a framework is applied, find the disabled policies in this set:
 
 ```bash
-FRAMEWORK=azure_essential_eight_ml2.json
+FRAMEWORK=azure_essential_eight_nov2023_ml2.json
 
 curl -s -H "Authorization: Bearer $TOKEN" -H "Account-Name: $SUBACCOUNT" \
   "https://${ACCOUNT}.lacework.net/api/v2/Policies" \
@@ -134,7 +143,7 @@ Apply both frameworks if you want the console to show the full progression. Appl
 
 ## Coverage by section
 
-### Azure Essential Eight ML1
+### Azure Essential Eight Nov 2023 ML1
 
 #### Application Control
 - `lacework-global-1061` — Ensure Azure Kubernetes Service (AKS) clusters have Role-Based Access Control (RBAC) enabled
@@ -207,9 +216,9 @@ Not addressable in Azure CSPM. Evidence via Intune / endpoint tooling.
 - `lacework-global-535` — Ensure Soft Delete is Enabled for Azure Containers and Blob Storage *(Manual)*
 - `lacework-global-579` — Ensure the Key Vault is Recoverable
 
-### Azure Essential Eight ML2
+### Azure Essential Eight Nov 2023 ML2
 
-Superset of ML1. Additions per section listed below (full expansion in `azure_essential_eight_ml2.json`).
+Superset of ML1. Additions per section listed below (full expansion in `azure_essential_eight_nov2023_ml2.json`).
 
 #### Application Control (additions)
 - `lacework-global-1567` — Azure Container Instances should use HTTPS only
