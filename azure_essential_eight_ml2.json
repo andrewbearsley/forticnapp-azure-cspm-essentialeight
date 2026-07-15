@@ -1,0 +1,386 @@
+{
+  "name": "Azure Essential Eight ML2",
+  "domains": [
+    "AZURE"
+  ],
+  "tags": [],
+  "sections": [
+    {
+      "name": "Application Control",
+      "policies": [
+        {
+          "policyId": "lacework-global-1061"
+        },
+        {
+          "policyId": "lacework-global-1395"
+        },
+        {
+          "policyId": "lacework-global-1567"
+        },
+        {
+          "policyId": "lacework-global-1880"
+        },
+        {
+          "policyId": "lacework-global-1986"
+        },
+        {
+          "policyId": "lacework-global-605"
+        },
+        {
+          "policyId": "lacework-global-611"
+        },
+        {
+          "policyId": "lacework-global-612"
+        },
+        {
+          "policyId": "lacework-global-614"
+        },
+        {
+          "policyId": "lacework-global-637"
+        },
+        {
+          "policyId": "lacework-global-642"
+        }
+      ]
+    },
+    {
+      "name": "Patch Applications",
+      "policies": [
+        {
+          "policyId": "lacework-global-1103"
+        },
+        {
+          "policyId": "lacework-global-1430"
+        },
+        {
+          "policyId": "lacework-global-1573"
+        },
+        {
+          "policyId": "lacework-global-1638"
+        },
+        {
+          "policyId": "lacework-global-1642"
+        },
+        {
+          "policyId": "lacework-global-1797"
+        },
+        {
+          "policyId": "lacework-global-1881"
+        },
+        {
+          "policyId": "lacework-global-1899"
+        },
+        {
+          "policyId": "lacework-global-1900"
+        },
+        {
+          "policyId": "lacework-global-1959"
+        },
+        {
+          "policyId": "lacework-global-1980"
+        },
+        {
+          "policyId": "lacework-global-583"
+        },
+        {
+          "policyId": "lacework-global-584"
+        },
+        {
+          "policyId": "lacework-global-585"
+        }
+      ]
+    },
+    {
+      "name": "Configure Microsoft Office Macro Settings",
+      "policies": []
+    },
+    {
+      "name": "User Application Hardening",
+      "policies": []
+    },
+    {
+      "name": "Restrict Administrative Privileges",
+      "policies": [
+        {
+          "policyId": "lacework-global-1011"
+        },
+        {
+          "policyId": "lacework-global-1014"
+        },
+        {
+          "policyId": "lacework-global-1023"
+        },
+        {
+          "policyId": "lacework-global-1032"
+        },
+        {
+          "policyId": "lacework-global-1040"
+        },
+        {
+          "policyId": "lacework-global-1041"
+        },
+        {
+          "policyId": "lacework-global-1047"
+        },
+        {
+          "policyId": "lacework-global-1048"
+        },
+        {
+          "policyId": "lacework-global-1050"
+        },
+        {
+          "policyId": "lacework-global-1061"
+        },
+        {
+          "policyId": "lacework-global-1099"
+        },
+        {
+          "policyId": "lacework-global-1105"
+        },
+        {
+          "policyId": "lacework-global-1393"
+        },
+        {
+          "policyId": "lacework-global-1404"
+        },
+        {
+          "policyId": "lacework-global-1461"
+        },
+        {
+          "policyId": "lacework-global-1563"
+        },
+        {
+          "policyId": "lacework-global-1676"
+        },
+        {
+          "policyId": "lacework-global-1880"
+        },
+        {
+          "policyId": "lacework-global-504"
+        },
+        {
+          "policyId": "lacework-global-505"
+        },
+        {
+          "policyId": "lacework-global-512"
+        },
+        {
+          "policyId": "lacework-global-518"
+        },
+        {
+          "policyId": "lacework-global-525"
+        },
+        {
+          "policyId": "lacework-global-526"
+        },
+        {
+          "policyId": "lacework-global-527"
+        },
+        {
+          "policyId": "lacework-global-593"
+        },
+        {
+          "policyId": "lacework-global-596"
+        },
+        {
+          "policyId": "lacework-global-639"
+        },
+        {
+          "policyId": "lacework-global-645"
+        }
+      ]
+    },
+    {
+      "name": "Patch Operating Systems",
+      "policies": [
+        {
+          "policyId": "lacework-global-1025"
+        },
+        {
+          "policyId": "lacework-global-1403"
+        },
+        {
+          "policyId": "lacework-global-1580"
+        },
+        {
+          "policyId": "lacework-global-1581"
+        },
+        {
+          "policyId": "lacework-global-1582"
+        },
+        {
+          "policyId": "lacework-global-1881"
+        },
+        {
+          "policyId": "lacework-global-1899"
+        },
+        {
+          "policyId": "lacework-global-1959"
+        },
+        {
+          "policyId": "lacework-global-1960"
+        },
+        {
+          "policyId": "lacework-global-1980"
+        },
+        {
+          "policyId": "lacework-global-522"
+        },
+        {
+          "policyId": "lacework-global-523"
+        },
+        {
+          "policyId": "lacework-global-524"
+        },
+        {
+          "policyId": "lacework-global-598"
+        },
+        {
+          "policyId": "lacework-global-602"
+        },
+        {
+          "policyId": "lacework-global-611"
+        },
+        {
+          "policyId": "lacework-global-614"
+        }
+      ]
+    },
+    {
+      "name": "Multi-factor Authentication",
+      "policies": [
+        {
+          "policyId": "lacework-global-1010"
+        },
+        {
+          "policyId": "lacework-global-1017"
+        },
+        {
+          "policyId": "lacework-global-1018"
+        },
+        {
+          "policyId": "lacework-global-1023"
+        },
+        {
+          "policyId": "lacework-global-1033"
+        },
+        {
+          "policyId": "lacework-global-500"
+        },
+        {
+          "policyId": "lacework-global-511"
+        },
+        {
+          "policyId": "lacework-global-514"
+        },
+        {
+          "policyId": "lacework-global-515"
+        },
+        {
+          "policyId": "lacework-global-518"
+        },
+        {
+          "policyId": "lacework-global-519"
+        },
+        {
+          "policyId": "lacework-global-520"
+        },
+        {
+          "policyId": "lacework-global-521"
+        },
+        {
+          "policyId": "lacework-global-526"
+        },
+        {
+          "policyId": "lacework-global-554"
+        },
+        {
+          "policyId": "lacework-global-597"
+        }
+      ]
+    },
+    {
+      "name": "Regular Backups",
+      "policies": [
+        {
+          "policyId": "lacework-global-1062"
+        },
+        {
+          "policyId": "lacework-global-1063"
+        },
+        {
+          "policyId": "lacework-global-1064"
+        },
+        {
+          "policyId": "lacework-global-1065"
+        },
+        {
+          "policyId": "lacework-global-1066"
+        },
+        {
+          "policyId": "lacework-global-1067"
+        },
+        {
+          "policyId": "lacework-global-1068"
+        },
+        {
+          "policyId": "lacework-global-1069"
+        },
+        {
+          "policyId": "lacework-global-1070"
+        },
+        {
+          "policyId": "lacework-global-1071"
+        },
+        {
+          "policyId": "lacework-global-1072"
+        },
+        {
+          "policyId": "lacework-global-1073"
+        },
+        {
+          "policyId": "lacework-global-1074"
+        },
+        {
+          "policyId": "lacework-global-1075"
+        },
+        {
+          "policyId": "lacework-global-1082"
+        },
+        {
+          "policyId": "lacework-global-1085"
+        },
+        {
+          "policyId": "lacework-global-1096"
+        },
+        {
+          "policyId": "lacework-global-1112"
+        },
+        {
+          "policyId": "lacework-global-1468"
+        },
+        {
+          "policyId": "lacework-global-1573"
+        },
+        {
+          "policyId": "lacework-global-1775"
+        },
+        {
+          "policyId": "lacework-global-2025"
+        },
+        {
+          "policyId": "lacework-global-535"
+        },
+        {
+          "policyId": "lacework-global-579"
+        },
+        {
+          "policyId": "lacework-global-604"
+        },
+        {
+          "policyId": "lacework-global-618"
+        }
+      ]
+    }
+  ]
+}
